@@ -20,7 +20,7 @@ Eine klassische Desktop-Umsetzung des Spiels **Tic-Tac-Toe** für zwei Personen,
 1. Repository klonen:
    ```bash
    git clone https://github.com
-   cd TTT
+   cd Game-Tic-Tac-Toe
    ```
 
 2. Die Projektmappe `TTT.sln` in Visual Studio öffnen.
